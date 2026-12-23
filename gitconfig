@@ -1,0 +1,5 @@
+# dotfiles (turner-oscar1): Small helper utilities collected over time.
+[init]
+	defaultBranch = main
+[pull]
+	rebase = true
